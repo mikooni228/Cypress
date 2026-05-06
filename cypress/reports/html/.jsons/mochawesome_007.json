@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-05-15T19:53:58.175Z",
+    "end": "2025-05-15T19:54:07.456Z",
+    "duration": 9281,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "1447b323-7c5c-420d-8b37-a2313e056b43",
+      "title": "",
+      "fullFile": "cypress\\tests\\new_test_suit\\Control_elements.js",
+      "file": "cypress\\tests\\new_test_suit\\Control_elements.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "839c9981-d438-4b10-aae6-711bb41f1fb2",
+          "title": "suit",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "case",
+              "fullTitle": "suit case",
+              "timedOut": null,
+              "duration": 9169,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://rahulshettyacademy.com/AutomationPractice/\");\ncy.frameLoaded(\"#courses-iframe\");\ncy.iframe().find('a[href=\"mentorship\"]').eq(0).click();\ncy.wait(2e3);\ncy.iframe().find('h1[class*=\"pricing-title\"]').should(\"have.length\", 2);",
+              "err": {},
+              "uuid": "dd0e4a59-1c4d-4984-b5c2-5c7f9e257e95",
+              "parentUUID": "839c9981-d438-4b10-aae6-711bb41f1fb2",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "dd0e4a59-1c4d-4984-b5c2-5c7f9e257e95"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 9169,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "custom-title",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

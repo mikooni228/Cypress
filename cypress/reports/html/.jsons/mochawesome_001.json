@@ -1,0 +1,95 @@
+{
+  "stats": {
+    "suites": 0,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2025-05-15T19:52:12.034Z",
+    "end": "2025-05-15T19:52:13.547Z",
+    "duration": 1513,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "cda49008-d9aa-44ea-8f98-64a8f1db02bc",
+      "title": "",
+      "fullFile": "cypress\\tests\\Cucumber_BDD\\market.js",
+      "file": "cypress\\tests\\Cucumber_BDD\\market.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [
+        {
+          "title": "An uncaught error was detected outside of a test",
+          "fullTitle": "An uncaught error was detected outside of a test",
+          "timedOut": null,
+          "duration": 642,
+          "state": "failed",
+          "speed": null,
+          "pass": false,
+          "fail": true,
+          "pending": false,
+          "context": "{\n  \"title\": \"cypress-mochawesome-reporter-screenshots\",\n  \"value\": [\n    [\n      \"\\\\Cucumber_BDD\\\\market.js\\\\An uncaught error was detected outside of a test (failed).png\"\n    ],\n    [\n      \"\\\\Cucumber_BDD\\\\market.js\\\\An uncaught error was detected outside of a test (failed) (attempt 2).png\"\n    ]\n  ]\n}",
+          "code": "throw err;",
+          "err": {
+            "message": "Error: The following error originated from your test code, not from Cypress.\n\n  > Expected to find a global registry (this usually means you are trying to define steps or hooks in support/e2e.js, which is not supported) (this might be a bug, please report at https://github.com/badeball/cypress-cucumber-preprocessor)\n\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\n\nCypress could not associate this error to any specific test.\n\nWe dynamically generated a new test to display this failure.",
+            "estack": "Error: The following error originated from your test code, not from Cypress.\n\n  > Expected to find a global registry (this usually means you are trying to define steps or hooks in support/e2e.js, which is not supported) (this might be a bug, please report at https://github.com/badeball/cypress-cucumber-preprocessor)\n\nWhen Cypress detects uncaught errors originating from your test code it will automatically fail the current test.\n\nCypress could not associate this error to any specific test.\n\nWe dynamically generated a new test to display this failure.\n    at createError (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:361:16)\n    at fail (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:414:39)\n    at assert (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:420:9)\n    at assertAndReturn (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:423:9)\n    at getRegistry (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:12370:49)\n    at defineBefore (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:13822:38)\n    at eval (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:14017:51)\n    at eval (https://rahulshettyacademy.com/__cypress/tests?p=cypress\\tests\\Cucumber_BDD\\market.js:14055:3)\n    at eval (<anonymous>)\n    at <unknown> (https://rahulshettyacademy.com/__cypress/runner/cypress_runner.js:111945:23)",
+            "diff": null
+          },
+          "uuid": "e5fb5312-c466-4062-a944-8bfc8f0a12fb",
+          "parentUUID": "cda49008-d9aa-44ea-8f98-64a8f1db02bc",
+          "isHook": false,
+          "skipped": false
+        }
+      ],
+      "suites": [],
+      "passes": [],
+      "failures": [
+        "e5fb5312-c466-4062-a944-8bfc8f0a12fb"
+      ],
+      "pending": [],
+      "skipped": [],
+      "duration": 642,
+      "root": true,
+      "rootEmpty": false,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "custom-title",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

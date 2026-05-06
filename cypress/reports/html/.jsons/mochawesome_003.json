@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-05-15T19:52:30.190Z",
+    "end": "2025-05-15T19:52:38.190Z",
+    "duration": 8000,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "0ec398ad-a2d7-44a3-8da6-ee5446865eea",
+      "title": "",
+      "fullFile": "cypress\\tests\\new_test_suit\\GreenKart.js",
+      "file": "cypress\\tests\\new_test_suit\\GreenKart.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "88a3a048-ec0c-49dc-b558-632279572101",
+          "title": "suit",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "case",
+              "fullTitle": "suit case",
+              "timedOut": null,
+              "duration": 7894,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://rahulshettyacademy.com/seleniumPractise/#/\");\ncy.get(\".search-keyword\").type(\"ca\");\ncy.wait(2e3);\ncy.get(\".products\").find(\".product\").as(\"get_products\").should(\"have.length\", 4).then(function() {\n  console.log(\"test syn\");\n});\ncy.get(\"@get_products\").eq(2).contains(\"ADD TO CART\").click();\ncy.get(\"@get_products\").each(($el) => {\n  const text = $el.find(\"h4.product-name\").text();\n  if (text.includes(\"Carrot\")) {\n    cy.wrap($el).contains(\"ADD TO CART\").click();\n  }\n});\ncy.get(\".brand\").as(\"logo\").should(\"have.text\", \"GREENKART\");\ncy.get(\"@logo\").then(function(logotext) {\n  cy.log(logotext.text());\n});\nconsole.log(\"test not syn\");\ncy.get(\"a.cart-icon\").click();\ncy.get(\"ul.cart-items\").find(\"li.cart-item:visible\").should(\"have.length\", 2);\ncy.get(\"button\").contains(\"PROCEED TO CHECKOUT\").click();\ncy.get(\"button\").contains(\"Place Order\").click();",
+              "err": {},
+              "uuid": "abac8671-9b96-4d31-86bf-40a78e2db5de",
+              "parentUUID": "88a3a048-ec0c-49dc-b558-632279572101",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "abac8671-9b96-4d31-86bf-40a78e2db5de"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 7894,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "reportPageTitle": "custom-title",
+        "embeddedScreenshots": true,
+        "inlineAssets": true,
+        "saveAllAttempts": false,
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}
